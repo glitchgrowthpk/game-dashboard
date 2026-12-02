@@ -1,14 +1,5 @@
 [
-  {
-    "id": "sword-knight",
-    "name": "Sword Knight Puzzle War",
-    "ga4PropertyId": "559933012",
-    "adCampaigns": ["SKPW", "SwordKnightPuzzleWar"]
-  },
-  {
-    "id": "jelly-slash",
-    "name": "Jelly Slash",
-    "ga4PropertyId": "560948377",
-    "adCampaigns": ["Jelly_Slash", "JellySlash"]
-  }
+  { "id": "sword-knight", "name": "Sword Knight Puzzle War", "ga4PropertyId": "559933012", "adCampaigns": ["SKPW", "SwordKnightPuzzleWar"] },
+  { "id": "jelly-slash", "name": "Jelly Slash", "ga4PropertyId": "560948377", "adCampaigns": ["Jelly_Slash", "JellySlash"] },
+  { "id": "balloon-fill", "name": "Balloon Fill (Android)", "ga4PropertyId": "500064220", "adCampaigns": ["BalloonFill"], "adCostPropertyId": "559933012" }
 ]

@@ -240,7 +240,8 @@ async function fetchGame(client, game, end) {
   };
   if (game.adCampaigns?.length) {
     await optional('campaigns', async () => {
-      const { byDate, campaigns } = await fetchSpend(client, pid, end, game.adCampaigns);
+      // Ad cost lives in whichever property the Google Ads account is linked to.
+      const { byDate, campaigns } = await fetchSpend(client, game.adCostPropertyId ?? pid, end, game.adCampaigns);
       for (const d of daily) d.spend = round(byDate.get(d.date) ?? 0, 2);
       return campaigns;
     });
