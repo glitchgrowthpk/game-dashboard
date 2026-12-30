@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:27:57.669Z",
-  "periodEnd": "2026-12-28",
+  "generatedAt": "2026-12-30T13:35:51.987Z",
+  "periodEnd": "2026-12-29",
   "demo": false,
   "games": [
     {
@@ -11,16 +11,6 @@
       "ok": true,
       "warnings": [],
       "daily": [
-        {
-          "date": "2026-11-29",
-          "dau": 580,
-          "newUsers": 287,
-          "sessions": 901,
-          "engagementSec": 194318,
-          "revenue": 0.94,
-          "adRevenue": 0.94,
-          "spend": 14.24
-        },
         {
           "date": "2026-11-30",
           "dau": 493,
@@ -283,32 +273,42 @@
         },
         {
           "date": "2026-12-26",
-          "dau": 79,
+          "dau": 80,
           "newUsers": 7,
-          "sessions": 115,
-          "engagementSec": 19634,
+          "sessions": 116,
+          "engagementSec": 19872,
           "revenue": 0.02,
           "adRevenue": 0.02,
           "spend": 0
         },
         {
           "date": "2026-12-27",
-          "dau": 81,
+          "dau": 85,
           "newUsers": 2,
-          "sessions": 119,
-          "engagementSec": 24597,
+          "sessions": 128,
+          "engagementSec": 27445,
           "revenue": 0.04,
           "adRevenue": 0.04,
           "spend": 0
         },
         {
           "date": "2026-12-28",
-          "dau": 58,
+          "dau": 72,
           "newUsers": 13,
-          "sessions": 94,
-          "engagementSec": 12543,
+          "sessions": 117,
+          "engagementSec": 20116,
           "revenue": 0.03,
           "adRevenue": 0.03,
+          "spend": 0
+        },
+        {
+          "date": "2026-12-29",
+          "dau": 77,
+          "newUsers": 5,
+          "sessions": 130,
+          "engagementSec": 18445,
+          "revenue": 0.02,
+          "adRevenue": 0.02,
           "spend": 0
         }
       ],
@@ -327,49 +327,43 @@
       "summary": {
         "last7": {
           "spend": 0,
-          "profit": 0.62,
+          "profit": 0.53,
           "roas": null,
           "days": 7,
-          "dauAvg": 90.7,
-          "newUsers": 39,
-          "sessions": 981,
-          "sessionsPerDau": 1.54,
+          "dauAvg": 91.4,
+          "newUsers": 41,
+          "sessions": 993,
+          "sessionsPerDau": 1.55,
           "engagementMinPerDau": 4.9,
-          "revenue": 0.62,
-          "adRevenue": 0.62
+          "revenue": 0.53,
+          "adRevenue": 0.53
         },
         "prev7": {
           "spend": 0,
-          "profit": 0.92,
+          "profit": 0.98,
           "roas": null,
           "days": 7,
-          "dauAvg": 124.7,
-          "newUsers": 49,
-          "sessions": 1434,
-          "sessionsPerDau": 1.64,
-          "engagementMinPerDau": 5.6,
-          "revenue": 0.92,
-          "adRevenue": 0.92
+          "dauAvg": 120.7,
+          "newUsers": 46,
+          "sessions": 1377,
+          "sessionsPerDau": 1.63,
+          "engagementMinPerDau": 5.4,
+          "revenue": 0.98,
+          "adRevenue": 0.98
         },
         "yesterday": {
-          "date": "2026-12-28",
-          "dau": 58,
-          "newUsers": 13,
-          "sessions": 94,
-          "engagementSec": 12543,
-          "revenue": 0.03,
-          "adRevenue": 0.03,
+          "date": "2026-12-29",
+          "dau": 77,
+          "newUsers": 5,
+          "sessions": 130,
+          "engagementSec": 18445,
+          "revenue": 0.02,
+          "adRevenue": 0.02,
           "spend": 0
         }
       },
       "retention": {
         "cohorts": [
-          {
-            "date": "2026-12-14",
-            "users": 9,
-            "d1": 0.2222,
-            "d7": 0
-          },
           {
             "date": "2026-12-15",
             "users": 6,
@@ -416,7 +410,7 @@
             "date": "2026-12-22",
             "users": 3,
             "d1": 0.3333,
-            "d7": null
+            "d7": 0
           },
           {
             "date": "2026-12-23",
@@ -447,6 +441,12 @@
             "users": 2,
             "d1": 0,
             "d7": null
+          },
+          {
+            "date": "2026-12-28",
+            "users": 13,
+            "d1": 0,
+            "d7": null
           }
         ],
         "d1": null,
@@ -455,147 +455,147 @@
       "events": [
         {
           "name": "battle",
-          "count7": 15946,
-          "prev7": 25803,
-          "users7": 246
+          "count7": 16472,
+          "prev7": 24095,
+          "users7": 241
         },
         {
           "name": "adoffer",
-          "count7": 5091,
-          "prev7": 7514,
-          "users7": 222
+          "count7": 6004,
+          "prev7": 7443,
+          "users7": 218
         },
         {
           "name": "home",
-          "count7": 4904,
-          "prev7": 7547,
-          "users7": 284
+          "count7": 5054,
+          "prev7": 7064,
+          "users7": 272
         },
         {
           "name": "meta",
-          "count7": 3085,
-          "prev7": 4937,
-          "users7": 240
+          "count7": 3325,
+          "prev7": 4618,
+          "users7": 231
         },
         {
           "name": "level_start",
-          "count7": 2292,
-          "prev7": 3651,
+          "count7": 2364,
+          "prev7": 3411,
           "users7": 331
         },
         {
           "name": "engagement",
-          "count7": 2107,
-          "prev7": 3387,
-          "users7": 270
+          "count7": 2165,
+          "prev7": 3165,
+          "users7": 261
         },
         {
           "name": "level_end",
-          "count7": 1933,
-          "prev7": 3141,
-          "users7": 240
+          "count7": 1992,
+          "prev7": 2936,
+          "users7": 232
         },
         {
           "name": "earn_virtual_currency",
-          "count7": 1838,
-          "prev7": 2887,
-          "users7": 237
+          "count7": 1939,
+          "prev7": 2745,
+          "users7": 230
         },
         {
           "name": "user_engagement",
-          "count7": 1182,
-          "prev7": 1690,
-          "users7": 439
+          "count7": 1186,
+          "prev7": 1623,
+          "users7": 434
         },
         {
           "name": "screen_view",
-          "count7": 993,
-          "prev7": 1526,
-          "users7": 465
+          "count7": 996,
+          "prev7": 1473,
+          "users7": 457
         },
         {
           "name": "session_start",
-          "count7": 863,
-          "prev7": 1270,
-          "users7": 495
+          "count7": 879,
+          "prev7": 1218,
+          "users7": 490
         },
         {
           "name": "ftue",
-          "count7": 543,
-          "prev7": 922,
-          "users7": 88
+          "count7": 532,
+          "prev7": 882,
+          "users7": 87
         },
         {
           "name": "ad_impression",
-          "count7": 262,
-          "prev7": 387,
-          "users7": 59
-        },
-        {
-          "name": "spend_virtual_currency",
-          "count7": 192,
-          "prev7": 328,
-          "users7": 71
-        },
-        {
-          "name": "ad_show",
-          "count7": 189,
-          "prev7": 325,
+          "count7": 248,
+          "prev7": 385,
           "users7": 56
         },
         {
+          "name": "spend_virtual_currency",
+          "count7": 196,
+          "prev7": 302,
+          "users7": 72
+        },
+        {
+          "name": "ad_show",
+          "count7": 181,
+          "prev7": 315,
+          "users7": 58
+        },
+        {
           "name": "app_remove",
-          "count7": 147,
-          "prev7": 210,
-          "users7": 147
-        },
-        {
-          "name": "first_open",
-          "count7": 39,
-          "prev7": 49,
-          "users7": 39
-        },
-        {
-          "name": "notifications",
-          "count7": 29,
-          "prev7": 57,
-          "users7": 29
-        },
-        {
-          "name": "ad_click",
-          "count7": 24,
-          "prev7": 96,
-          "users7": 19
+          "count7": 138,
+          "prev7": 205,
+          "users7": 138
         },
         {
           "name": "ad_clicked",
-          "count7": 18,
-          "prev7": 118,
-          "users7": 10
+          "count7": 42,
+          "prev7": 115,
+          "users7": 12
+        },
+        {
+          "name": "first_open",
+          "count7": 41,
+          "prev7": 46,
+          "users7": 41
+        },
+        {
+          "name": "ad_click",
+          "count7": 27,
+          "prev7": 92,
+          "users7": 21
+        },
+        {
+          "name": "notifications",
+          "count7": 27,
+          "prev7": 55,
+          "users7": 27
         },
         {
           "name": "tutorial",
-          "count7": 13,
-          "prev7": 24,
-          "users7": 5
-        },
-        {
-          "name": "os_update",
-          "count7": 7,
-          "prev7": 6,
+          "count7": 19,
+          "prev7": 22,
           "users7": 7
         },
         {
+          "name": "os_update",
+          "count7": 9,
+          "prev7": 7,
+          "users7": 9
+        },
+        {
           "name": "ad_reward",
-          "count7": 1,
+          "count7": 2,
           "prev7": 4,
-          "users7": 1
+          "users7": 2
         },
         {
           "name": "ad_rewardreceived",
-          "count7": 1,
+          "count7": 2,
           "prev7": 3,
-          "users7": 1
+          "users7": 2
         },
         {
           "name": "app_exception",
@@ -608,22 +608,16 @@
           "count7": 0,
           "prev7": 1,
           "users7": 0
-        },
-        {
-          "name": "app_clear_data",
-          "count7": 0,
-          "prev7": 1,
-          "users7": 0
         }
       ],
       "versions": [
         {
           "name": "1.4.18",
-          "users": 148
+          "users": 145
         },
         {
           "name": "1.4.19",
-          "users": 146
+          "users": 140
         },
         {
           "name": "1.4.20",
@@ -631,7 +625,7 @@
         },
         {
           "name": "1.1.0",
-          "users": 40
+          "users": 42
         },
         {
           "name": "1.3.1",
@@ -641,30 +635,30 @@
       "countries": [
         {
           "name": "Iran",
-          "users": 50
+          "users": 48
         },
         {
           "name": "Haiti",
-          "users": 25
-        },
-        {
-          "name": "India",
-          "users": 25
-        },
-        {
-          "name": "Guinea",
           "users": 22
         },
         {
+          "name": "Guinea",
+          "users": 21
+        },
+        {
           "name": "Sudan",
-          "users": 18
+          "users": 21
+        },
+        {
+          "name": "India",
+          "users": 20
         },
         {
           "name": "Egypt",
           "users": 17
         },
         {
-          "name": "Ghana",
+          "name": "Yemen",
           "users": 15
         },
         {
@@ -672,7 +666,7 @@
           "users": 14
         },
         {
-          "name": "Yemen",
+          "name": "Myanmar (Burma)",
           "users": 14
         },
         {
@@ -683,7 +677,7 @@
       "platforms": [
         {
           "name": "Android",
-          "users": 457
+          "users": 451
         }
       ]
     },
@@ -695,16 +689,6 @@
       "ok": true,
       "warnings": [],
       "daily": [
-        {
-          "date": "2026-11-29",
-          "dau": 3,
-          "newUsers": 0,
-          "sessions": 8,
-          "engagementSec": 2492,
-          "revenue": 0,
-          "adRevenue": 0,
-          "spend": 0
-        },
         {
           "date": "2026-11-30",
           "dau": 8,
@@ -994,6 +978,16 @@
           "revenue": 0,
           "adRevenue": 0,
           "spend": 0
+        },
+        {
+          "date": "2026-12-29",
+          "dau": 7,
+          "newUsers": 5,
+          "sessions": 9,
+          "engagementSec": 1503,
+          "revenue": 0,
+          "adRevenue": 0,
+          "spend": 0
         }
       ],
       "campaigns": [],
@@ -1003,11 +997,11 @@
           "profit": 0,
           "roas": null,
           "days": 7,
-          "dauAvg": 7.3,
+          "dauAvg": 7,
           "newUsers": 27,
-          "sessions": 93,
-          "sessionsPerDau": 1.82,
-          "engagementMinPerDau": 1.5,
+          "sessions": 92,
+          "sessionsPerDau": 1.88,
+          "engagementMinPerDau": 1.9,
           "revenue": 0,
           "adRevenue": 0
         },
@@ -1016,20 +1010,20 @@
           "profit": 0,
           "roas": null,
           "days": 7,
-          "dauAvg": 3.4,
-          "newUsers": 9,
-          "sessions": 41,
-          "sessionsPerDau": 1.71,
+          "dauAvg": 4.1,
+          "newUsers": 12,
+          "sessions": 44,
+          "sessionsPerDau": 1.52,
           "engagementMinPerDau": 1.1,
           "revenue": 0,
           "adRevenue": 0
         },
         "yesterday": {
-          "date": "2026-12-28",
-          "dau": 12,
-          "newUsers": 9,
-          "sessions": 41,
-          "engagementSec": 604,
+          "date": "2026-12-29",
+          "dau": 7,
+          "newUsers": 5,
+          "sessions": 9,
+          "engagementSec": 1503,
           "revenue": 0,
           "adRevenue": 0,
           "spend": 0
@@ -1077,7 +1071,7 @@
             "date": "2026-12-22",
             "users": 5,
             "d1": 0,
-            "d7": null
+            "d7": 0
           },
           {
             "date": "2026-12-23",
@@ -1108,6 +1102,12 @@
             "users": 3,
             "d1": 0,
             "d7": null
+          },
+          {
+            "date": "2026-12-28",
+            "users": 9,
+            "d1": 0,
+            "d7": null
           }
         ],
         "d1": null,
@@ -1116,21 +1116,21 @@
       "events": [
         {
           "name": "screen_view",
-          "count7": 93,
-          "prev7": 26,
-          "users7": 46
+          "count7": 92,
+          "prev7": 32,
+          "users7": 43
         },
         {
           "name": "session_start",
-          "count7": 81,
-          "prev7": 32,
-          "users7": 48
+          "count7": 79,
+          "prev7": 36,
+          "users7": 45
         },
         {
           "name": "user_engagement",
-          "count7": 61,
-          "prev7": 30,
-          "users7": 39
+          "count7": 58,
+          "prev7": 38,
+          "users7": 36
         },
         {
           "name": "app_clear_data",
@@ -1141,20 +1141,20 @@
         {
           "name": "app_remove",
           "count7": 29,
-          "prev7": 16,
+          "prev7": 18,
           "users7": 29
         },
         {
           "name": "first_open",
           "count7": 27,
-          "prev7": 9,
+          "prev7": 12,
           "users7": 27
         },
         {
           "name": "ad_impression",
-          "count7": 8,
-          "prev7": 0,
-          "users7": 3
+          "count7": 7,
+          "prev7": 1,
+          "users7": 2
         },
         {
           "name": "os_update",
@@ -1166,36 +1166,32 @@
       "versions": [
         {
           "name": "2",
-          "users": 46
+          "users": 43
         }
       ],
       "countries": [
         {
           "name": "India",
-          "users": 7
+          "users": 6
         },
         {
           "name": "United States",
           "users": 5
         },
         {
-          "name": "Algeria",
-          "users": 4
-        },
-        {
           "name": "Egypt",
-          "users": 4
+          "users": 3
         },
         {
           "name": "Mexico",
           "users": 3
         },
         {
-          "name": "Bangladesh",
+          "name": "Algeria",
           "users": 2
         },
         {
-          "name": "Brazil",
+          "name": "Canada",
           "users": 2
         },
         {
@@ -1207,6 +1203,10 @@
           "users": 2
         },
         {
+          "name": "Iraq",
+          "users": 2
+        },
+        {
           "name": "United Kingdom",
           "users": 2
         }
@@ -1214,7 +1214,7 @@
       "platforms": [
         {
           "name": "Android",
-          "users": 46
+          "users": 43
         }
       ]
     },
@@ -1226,16 +1226,6 @@
       "ok": true,
       "warnings": [],
       "daily": [
-        {
-          "date": "2026-11-29",
-          "dau": 2956,
-          "newUsers": 1075,
-          "sessions": 4074,
-          "engagementSec": 320731,
-          "revenue": 1.03,
-          "adRevenue": 1.03,
-          "spend": 0
-        },
         {
           "date": "2026-11-30",
           "dau": 2391,
@@ -1498,33 +1488,43 @@
         },
         {
           "date": "2026-12-26",
-          "dau": 2445,
-          "newUsers": 459,
-          "sessions": 3367,
-          "engagementSec": 279741,
+          "dau": 2451,
+          "newUsers": 460,
+          "sessions": 3371,
+          "engagementSec": 280281,
           "revenue": 0.68,
           "adRevenue": 0.68,
           "spend": 2.68
         },
         {
           "date": "2026-12-27",
-          "dau": 2365,
-          "newUsers": 414,
-          "sessions": 3237,
-          "engagementSec": 247023,
+          "dau": 2413,
+          "newUsers": 419,
+          "sessions": 3299,
+          "engagementSec": 251477,
           "revenue": 0.65,
           "adRevenue": 0.65,
           "spend": 0
         },
         {
           "date": "2026-12-28",
-          "dau": 2077,
-          "newUsers": 339,
-          "sessions": 2957,
-          "engagementSec": 225611,
+          "dau": 2174,
+          "newUsers": 354,
+          "sessions": 3093,
+          "engagementSec": 239438,
           "revenue": 0.57,
           "adRevenue": 0.57,
           "spend": 0
+        },
+        {
+          "date": "2026-12-29",
+          "dau": 2311,
+          "newUsers": 593,
+          "sessions": 3174,
+          "engagementSec": 283885,
+          "revenue": 0.87,
+          "adRevenue": 0.87,
+          "spend": 5.69
         }
       ],
       "campaigns": [
@@ -1535,61 +1535,60 @@
         },
         {
           "name": "Android_BalloonFill_CPI_WW_01Dec26",
-          "spend7": 15.55,
-          "spendPrev7": 38.29
+          "spend7": 10.17,
+          "spendPrev7": 38.3
+        },
+        {
+          "name": "Android_BalloonFill_CPI_50LowCost_Dec26",
+          "spend7": 5.69,
+          "spendPrev7": 0
         },
         {
           "name": "Android_BalloonFill_WW_ARO_10Dec26",
           "spend7": 0,
-          "spendPrev7": 0.1
+          "spendPrev7": 0
         }
       ],
       "summary": {
         "last7": {
-          "spend": 60.36,
-          "profit": -48.92,
-          "roas": 0.1895,
+          "spend": 60.67,
+          "profit": -49.79,
+          "roas": 0.1793,
           "days": 7,
-          "dauAvg": 2572.3,
-          "newUsers": 4180,
-          "sessions": 24811,
+          "dauAvg": 2542,
+          "newUsers": 4047,
+          "sessions": 24539,
           "sessionsPerDau": 1.38,
-          "engagementMinPerDau": 1.9,
-          "revenue": 11.44,
-          "adRevenue": 11.44
+          "engagementMinPerDau": 2,
+          "revenue": 10.88,
+          "adRevenue": 10.88
         },
         "prev7": {
-          "spend": 38.38,
-          "profit": -31.63,
-          "roas": 0.1759,
+          "spend": 38.29,
+          "profit": -30.82,
+          "roas": 0.1951,
           "days": 7,
-          "dauAvg": 2981.6,
-          "newUsers": 5778,
-          "sessions": 27882,
+          "dauAvg": 2939,
+          "newUsers": 5763,
+          "sessions": 27559,
           "sessionsPerDau": 1.34,
-          "engagementMinPerDau": 1.8,
-          "revenue": 6.75,
-          "adRevenue": 6.75
+          "engagementMinPerDau": 1.9,
+          "revenue": 7.47,
+          "adRevenue": 7.47
         },
         "yesterday": {
-          "date": "2026-12-28",
-          "dau": 2077,
-          "newUsers": 339,
-          "sessions": 2957,
-          "engagementSec": 225611,
-          "revenue": 0.57,
-          "adRevenue": 0.57,
-          "spend": 0
+          "date": "2026-12-29",
+          "dau": 2311,
+          "newUsers": 593,
+          "sessions": 3174,
+          "engagementSec": 283885,
+          "revenue": 0.87,
+          "adRevenue": 0.87,
+          "spend": 5.69
         }
       },
       "retention": {
         "cohorts": [
-          {
-            "date": "2026-12-14",
-            "users": 931,
-            "d1": 0.101,
-            "d7": 0.0408
-          },
           {
             "date": "2026-12-15",
             "users": 759,
@@ -1618,25 +1617,25 @@
             "date": "2026-12-19",
             "users": 835,
             "d1": 0.1605,
-            "d7": 0.0671
+            "d7": 0.0683
           },
           {
             "date": "2026-12-20",
             "users": 840,
             "d1": 0.1179,
-            "d7": 0.0333
+            "d7": 0.0381
           },
           {
             "date": "2026-12-21",
             "users": 758,
             "d1": 0.1478,
-            "d7": 0.0383
+            "d7": 0.0422
           },
           {
             "date": "2026-12-22",
             "users": 744,
             "d1": 0.1613,
-            "d7": null
+            "d7": 0.0524
           },
           {
             "date": "2026-12-23",
@@ -1658,192 +1657,194 @@
           },
           {
             "date": "2026-12-26",
-            "users": 457,
-            "d1": 0.1444,
+            "users": 458,
+            "d1": 0.1485,
             "d7": null
           },
           {
             "date": "2026-12-27",
-            "users": 413,
-            "d1": 0.0775,
+            "users": 418,
+            "d1": 0.0789,
+            "d7": null
+          },
+          {
+            "date": "2026-12-28",
+            "users": 354,
+            "d1": 0.1243,
             "d7": null
           }
         ],
-        "d1": 0.1362,
-        "d7": 0.0469
+        "d1": 0.1393,
+        "d7": 0.0496
       },
       "events": [
         {
           "name": "user_engagement",
-          "count7": 33957,
-          "prev7": 39760,
-          "users7": 13055
+          "count7": 33593,
+          "prev7": 39144,
+          "users7": 12850
         },
         {
           "name": "screen_view",
-          "count7": 33429,
-          "prev7": 37720,
-          "users7": 13618
+          "count7": 33015,
+          "prev7": 37268,
+          "users7": 13487
         },
         {
           "name": "session_start",
-          "count7": 21788,
-          "prev7": 25066,
-          "users7": 13658
+          "count7": 21598,
+          "prev7": 24693,
+          "users7": 13511
         },
         {
           "name": "app_exception",
-          "count7": 13675,
-          "prev7": 16374,
-          "users7": 2878
+          "count7": 13464,
+          "prev7": 15707,
+          "users7": 2818
         },
         {
           "name": "ad_impression",
-          "count7": 11320,
-          "prev7": 11563,
-          "users7": 3445
+          "count7": 11395,
+          "prev7": 11668,
+          "users7": 3469
         },
         {
           "name": "app_remove",
-          "count7": 4192,
-          "prev7": 4782,
-          "users7": 4176
+          "count7": 4152,
+          "prev7": 4681,
+          "users7": 4138
         },
         {
           "name": "first_open",
-          "count7": 4180,
-          "prev7": 5778,
-          "users7": 4171
-        },
-        {
-          "name": "ad_click",
-          "count7": 1580,
-          "prev7": 1878,
-          "users7": 849
+          "count7": 4047,
+          "prev7": 5763,
+          "users7": 4040
         },
         {
           "name": "level_start",
-          "count7": 377,
+          "count7": 3304,
           "prev7": 0,
-          "users7": 47
+          "users7": 372
         },
         {
           "name": "level_end",
-          "count7": 337,
+          "count7": 3189,
           "prev7": 0,
-          "users7": 39
+          "users7": 356
         },
         {
           "name": "offer_shown",
-          "count7": 258,
+          "count7": 1828,
           "prev7": 0,
-          "users7": 36
+          "users7": 317
         },
         {
-          "name": "ad_reward",
-          "count7": 231,
-          "prev7": 211,
-          "users7": 156
-        },
-        {
-          "name": "app_clear_data",
-          "count7": 79,
-          "prev7": 85,
-          "users7": 79
+          "name": "ad_click",
+          "count7": 1548,
+          "prev7": 1941,
+          "users7": 852
         },
         {
           "name": "tutorial_begin",
-          "count7": 39,
+          "count7": 355,
           "prev7": 0,
-          "users7": 39
-        },
-        {
-          "name": "offer_tapped",
-          "count7": 34,
-          "prev7": 0,
-          "users7": 13
+          "users7": 354
         },
         {
           "name": "tutorial_complete",
-          "count7": 26,
+          "count7": 272,
           "prev7": 0,
-          "users7": 26
+          "users7": 271
         },
         {
-          "name": "gift_placed",
-          "count7": 20,
-          "prev7": 0,
-          "users7": 14
+          "name": "ad_reward",
+          "count7": 262,
+          "prev7": 205,
+          "users7": 177
         },
         {
           "name": "video_not_ready",
-          "count7": 20,
+          "count7": 199,
           "prev7": 0,
-          "users7": 17
+          "users7": 129
+        },
+        {
+          "name": "offer_tapped",
+          "count7": 129,
+          "prev7": 0,
+          "users7": 74
         },
         {
           "name": "level_continue",
-          "count7": 16,
+          "count7": 128,
           "prev7": 0,
-          "users7": 15
+          "users7": 106
         },
         {
-          "name": "offer_watched",
-          "count7": 12,
+          "name": "gift_placed",
+          "count7": 115,
           "prev7": 0,
-          "users7": 5
+          "users7": 100
+        },
+        {
+          "name": "app_clear_data",
+          "count7": 77,
+          "prev7": 101,
+          "users7": 77
         },
         {
           "name": "style_unlocked",
-          "count7": 11,
+          "count7": 46,
           "prev7": 0,
-          "users7": 8
+          "users7": 43
         },
         {
-          "name": "app_update",
-          "count7": 8,
+          "name": "offer_watched",
+          "count7": 33,
           "prev7": 0,
-          "users7": 8
-        },
-        {
-          "name": "os_update",
-          "count7": 8,
-          "prev7": 1,
-          "users7": 8
-        },
-        {
-          "name": "visitor_stays",
-          "count7": 5,
-          "prev7": 0,
-          "users7": 5
+          "users7": 19
         },
         {
           "name": "day_return",
-          "count7": 2,
+          "count7": 19,
           "prev7": 0,
-          "users7": 2
+          "users7": 19
+        },
+        {
+          "name": "visitor_stays",
+          "count7": 16,
+          "prev7": 0,
+          "users7": 16
+        },
+        {
+          "name": "app_update",
+          "count7": 10,
+          "prev7": 0,
+          "users7": 10
+        },
+        {
+          "name": "os_update",
+          "count7": 7,
+          "prev7": 3,
+          "users7": 7
         }
       ],
       "versions": [
         {
           "name": "1.0.21",
-          "users": 7371
+          "users": 7212
         },
         {
           "name": "1.0.22",
-          "users": 4283
+          "users": 4233
         },
         {
           "name": "1.0.34",
-          "users": 1609
+          "users": 1403
         },
         {
           "name": "1.1.0",
-          "users": 56
-        },
-        {
-          "name": "1.0.15",
-          "users": 1
+          "users": 410
         },
         {
           "name": "1.0.19",
@@ -1853,49 +1854,49 @@
       "countries": [
         {
           "name": "India",
-          "users": 11913
+          "users": 11768
         },
         {
           "name": "Pakistan",
-          "users": 226
+          "users": 264
         },
         {
           "name": "Iran",
-          "users": 202
+          "users": 170
         },
         {
           "name": "Iraq",
-          "users": 130
+          "users": 132
         },
         {
           "name": "Algeria",
-          "users": 102
+          "users": 95
         },
         {
-          "name": "United States",
-          "users": 47
+          "name": "Indonesia",
+          "users": 61
+        },
+        {
+          "name": "Bangladesh",
+          "users": 58
         },
         {
           "name": "Egypt",
+          "users": 53
+        },
+        {
+          "name": "United States",
           "users": 46
         },
         {
           "name": "Morocco",
-          "users": 46
-        },
-        {
-          "name": "Bangladesh",
-          "users": 45
-        },
-        {
-          "name": "Indonesia",
-          "users": 43
+          "users": 36
         }
       ],
       "platforms": [
         {
           "name": "Android",
-          "users": 13317
+          "users": 13143
         }
       ]
     }
